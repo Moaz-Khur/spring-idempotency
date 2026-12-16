@@ -142,7 +142,7 @@ refactoring belongs in a pull request of its own.
 
 **Formatting.** Four-space indent, lines up to about 120 characters, explicit local types (no `var`), no Lombok,
 `"...%s".formatted(...)` rather than `String.format`. Arguments that do not fit on one line go one per line at an
-indent of eight.
+indent of eight. The root `.editorconfig` gives editors the indent, line length, line endings and final newline.
 
 **Tests.** A bug fix comes with a test that fails without the fix; new behaviour comes with tests for it.
 
